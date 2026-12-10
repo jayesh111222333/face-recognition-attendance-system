@@ -3,7 +3,7 @@ import {
   serial,
   varchar,
   text,
-  timestamp,
+  timestamp, 
   date,
   time,
   integer,
