@@ -10,7 +10,7 @@ export interface JWTPayload {
 }
 
 // Hash password
-export async function hashPassword(password: string): Promise<string> {
+export async function hashPassword(password: string): Promise<string> { 
   return bcrypt.hash(password, 12);
 }
 
