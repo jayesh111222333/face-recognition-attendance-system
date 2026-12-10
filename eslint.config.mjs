@@ -6,7 +6,7 @@ export default defineConfig([
   ...nextCoreWebVitals,
   {
     rules: {
-      // These React Compiler suggestions do not indicate a correctness issue in
+      // These React Compiler suggestions do not indicate a correctness issue in 
       // the existing client-side data-loading and cleanup effects.
       "react-hooks/immutability": "off",
       "react-hooks/set-state-in-effect": "off",
